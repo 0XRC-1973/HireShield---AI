@@ -1,0 +1,19 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.env.local
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
