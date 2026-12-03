@@ -1,7 +1,8 @@
 import axios from 'axios';
 import type { JobScanResponse, JobHistoryItem, DashboardStats, UserProfile } from '../types';
 
-const API_BASE = 'http://127.0.0.1:8000/api';
+const BACKEND_URL = (import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000').replace(/\/$/, '');
+const API_BASE = `${BACKEND_URL}/api`;
 
 const api = axios.create({
   baseURL: API_BASE,

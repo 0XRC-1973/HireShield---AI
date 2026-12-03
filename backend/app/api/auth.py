@@ -1,7 +1,7 @@
 import os
 import uuid
 import shutil
-from fastapi import APIRouter, Depends, HTTPException, status, UploadFile, File
+from fastapi import APIRouter, Depends, HTTPException, status, UploadFile, File, Request
 from sqlalchemy.orm import Session
 from app.database.session import get_db
 from app.models.user import User
@@ -64,6 +64,7 @@ def update_profile(
 
 @router.post("/profile/avatar", response_model=UserResponse)
 def upload_avatar(
+    request: Request,
     file: UploadFile = File(...),
     current_user: User = Depends(get_current_user),
     db: Session = Depends(get_db)
@@ -79,7 +80,8 @@ def upload_avatar(
     with open(filepath, "wb") as buffer:
         shutil.copyfileobj(file.file, buffer)
 
-    current_user.avatar_url = f"http://127.0.0.1:8000/uploads/avatars/{filename}"
+    base_url = str(request.base_url).rstrip("/")
+    current_user.avatar_url = f"{base_url}/uploads/avatars/{filename}"
     db.commit()
     db.refresh(current_user)
     return current_user
