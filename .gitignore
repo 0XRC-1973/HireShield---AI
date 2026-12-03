@@ -1,19 +1,18 @@
-@"
-# Python
+# Python & Virtual Env
 __pycache__/
 *.py[cod]
 venv/
-.venv/
 .env
+ml_models/*.joblib
 
-# Node / Frontend
-node_modules/
-dist/
-build/
-.env.local
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
 
-# IDE & OS
-.vscode/
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
 .DS_Store
-Thumbs.db
-"@ | Out-File -FilePath .gitignore -Encoding utf8
+.vscode/

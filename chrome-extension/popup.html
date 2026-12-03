@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HireShield AI</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">🛡️ HireShield <span>AI</span></div>
+      <div class="badge">V57 Live Guard</div>
+    </header>
+
+    <div class="card">
+      <label>Detected / Custom Job Title</label>
+      <input type="text" id="jobTitle" placeholder="Extracting from page..." />
+
+      <label>Company Name</label>
+      <input type="text" id="companyName" placeholder="e.g. Acme Corp" />
+
+      <label>Recruiter Email (Optional)</label>
+      <input type="email" id="recruiterEmail" placeholder="hr@company.com" />
+
+      <label>Extracted Page / Job Description</label>
+      <textarea id="jobDescription" rows="4" placeholder="Page job text will auto-load here..."></textarea>
+
+      <button id="scanBtn">Scan Current Job Listing</button>
+    </div>
+
+    <div id="loading" class="hidden status">Analyzing with NLP & DNS Engine...</div>
+    <div id="errorBox" class="hidden error"></div>
+
+    <div id="resultCard" class="hidden result-card">
+      <div class="score-row">
+        <div>
+          <span id="riskBadge" class="risk-badge">LOW</span>
+          <p class="sub">Fraud Risk Assessment</p>
+        </div>
+        <div class="score-num"><span id="riskScore">0</span><small>/100</small></div>
+      </div>
+
+      <p id="summaryText" class="summary"></p>
+
+      <div class="flags-section">
+        <h4>Detected Red Flags</h4>
+        <ul id="redFlagsList"></ul>
+      </div>
+
+      <p id="recommendationText" class="recommendation"></p>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

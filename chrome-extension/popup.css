@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  width: 360px;
+  background: #040711;
+  color: #f1f5f9;
+  padding: 14px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #22d3ee;
+}
+
+.badge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(34, 211, 238, 0.15);
+  color: #67e8f9;
+  border: 1px solid rgba(34, 211, 238, 0.35);
+}
+
+.card, .result-card {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 12px;
+}
+
+label {
+  display: block;
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 8px;
+  margin-bottom: 4px;
+}
+
+label:first-child {
+  margin-top: 0;
+}
+
+input, textarea {
+  width: 100%;
+  background: rgba(2, 6, 23, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  padding: 7px 9px;
+  color: #fff;
+  font-size: 12px;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #22d3ee;
+}
+
+button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #22d3ee, #3b82f6);
+  color: #020617;
+  font-weight: 800;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.08);
+}
+
+.hidden {
+  display: none;
+}
+
+.status {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 12px;
+  color: #22d3ee;
+}
+
+.error {
+  margin-top: 10px;
+  padding: 8px;
+  border-radius: 8px;
+  background: rgba(244, 63, 94, 0.15);
+  border: 1px solid rgba(244, 63, 94, 0.4);
+  color: #fda4af;
+  font-size: 11px;
+}
+
+.result-card {
+  margin-top: 12px;
+}
+
+.score-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 8px;
+}
+
+.risk-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  background: rgba(34, 211, 238, 0.2);
+  color: #67e8f9;
+}
+
+.risk-badge.CRITICAL, .risk-badge.HIGH {
+  background: rgba(244, 63, 94, 0.2);
+  color: #fda4af;
+}
+
+.risk-badge.LOW {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+}
+
+.sub {
+  font-size: 10px;
+  color: #94a3b8;
+  margin-top: 3px;
+}
+
+.score-num {
+  font-size: 26px;
+  font-weight: 900;
+  color: #22d3ee;
+}
+
+.score-num small {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.summary {
+  font-size: 12px;
+  margin-top: 8px;
+  color: #e2e8f0;
+  line-height: 1.4;
+}
+
+.flags-section {
+  margin-top: 8px;
+}
+
+.flags-section h4 {
+  font-size: 11px;
+  color: #fb7185;
+  margin-bottom: 4px;
+}
+
+.flags-section ul {
+  padding-left: 16px;
+  font-size: 11px;
+  color: #cbd5e1;
+}
+
+.flags-section li {
+  margin-bottom: 3px;
+}
+
+.recommendation {
+  margin-top: 8px;
+  padding: 7px;
+  border-radius: 8px;
+  background: rgba(34, 211, 238, 0.08);
+  font-size: 11px;
+  color: #67e8f9;
+}
