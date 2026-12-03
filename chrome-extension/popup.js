@@ -1,4 +1,4 @@
-const API_URL = "https://hireshield-api-qolb.onrender.com";
+const API_URL = "https://<aapka-render-url>.onrender.com/api/jobs/scan";
 let currentTabUrl = "";
 
 document.addEventListener("DOMContentLoaded", async () => {
