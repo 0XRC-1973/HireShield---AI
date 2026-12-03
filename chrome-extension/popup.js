@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8000/api/jobs/scan";
+const API_URL = "https://hireshield-api-qolb.onrender.com";
 let currentTabUrl = "";
 
 document.addEventListener("DOMContentLoaded", async () => {
