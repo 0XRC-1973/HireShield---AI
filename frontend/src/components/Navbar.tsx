@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { ShieldAlert, Search, Building2, History, LayoutDashboard, User, LogIn, LogOut } from 'lucide-react';
 import type { UserProfile } from '../types';
 
@@ -21,7 +21,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     { id: 'scanner', label: 'Job Scanner', icon: Search },
     { id: 'verify', label: 'Company Verify', icon: Building2 },
     { id: 'history', label: 'Scan History', icon: History },
-    { id: 'dashboard', label: 'Dashboard V57', icon: LayoutDashboard },
+    { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
     { id: 'profile', label: 'Profile', icon: User },
   ];
 
@@ -39,7 +39,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <span className="text-lg font-extrabold tracking-tight text-white">
               HireShield <span className="bg-gradient-to-r from-cyan-300 to-indigo-400 bg-clip-text text-transparent">AI</span>
             </span>
-            <p className="text-[11px] text-slate-400">V57 Glass Intelligence Suite</p>
+            <p className="text-[11px] text-slate-400">AI Job Fraud Detector</p>
           </div>
         </div>
 

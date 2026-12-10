@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -9,46 +9,56 @@
 <body>
   <div class="container">
     <header class="header">
-      <div class="logo">🛡️ HireShield <span>AI</span></div>
-      <div class="badge">V57 Live Guard</div>
+      <div class="brand">
+        <span class="shield-icon">🛡️</span>
+        <h1>HireShield <span>AI</span></h1>
+      </div>
+      <span class="badge">Live Guard</span>
     </header>
 
     <div class="card">
-      <label>Detected / Custom Job Title</label>
-      <input type="text" id="jobTitle" placeholder="Extracting from page..." />
+      <div class="field">
+        <label for="jobTitle">Detected / Custom Job Title</label>
+        <input type="text" id="jobTitle" placeholder="e.g. Software Engineer Intern" />
+      </div>
 
-      <label>Company Name</label>
-      <input type="text" id="companyName" placeholder="e.g. Acme Corp" />
+      <div class="field">
+        <label for="companyName">Company Name</label>
+        <input type="text" id="companyName" placeholder="e.g. Tata Consultancy Services" />
+      </div>
 
-      <label>Recruiter Email (Optional)</label>
-      <input type="email" id="recruiterEmail" placeholder="hr@company.com" />
+      <div class="field">
+        <label for="recruiterEmail">Recruiter Email (Optional)</label>
+        <input type="email" id="recruiterEmail" placeholder="hr@company.com" />
+      </div>
 
-      <label>Extracted Page / Job Description</label>
-      <textarea id="jobDescription" rows="4" placeholder="Page job text will auto-load here..."></textarea>
+      <div class="field">
+        <label for="jobDesc">Extracted Page / Job Description</label>
+        <textarea id="jobDesc" rows="4" placeholder="Paste job details or auto-extracted text..."></textarea>
+      </div>
 
-      <button id="scanBtn">Scan Current Job Listing</button>
+      <button id="scanBtn" class="btn-primary">Scan Current Job Listing</button>
     </div>
 
-    <div id="loading" class="hidden status">Analyzing with NLP & DNS Engine...</div>
-    <div id="errorBox" class="hidden error"></div>
-
-    <div id="resultCard" class="hidden result-card">
-      <div class="score-row">
+    <div id="resultCard" class="card result-card hidden">
+      <div class="result-top">
         <div>
-          <span id="riskBadge" class="risk-badge">LOW</span>
-          <p class="sub">Fraud Risk Assessment</p>
+          <span id="riskBadge" class="risk-badge">LOW RISK</span>
+          <p class="subtext">Fraud Risk Assessment</p>
         </div>
-        <div class="score-num"><span id="riskScore">0</span><small>/100</small></div>
+        <div class="score-box">
+          <span id="riskScore">12</span><small>/100</small>
+        </div>
       </div>
 
       <p id="summaryText" class="summary"></p>
 
       <div class="flags-section">
-        <h4>Detected Red Flags</h4>
-        <ul id="redFlagsList"></ul>
+        <h4>Detected Signals & Red Flags</h4>
+        <ul id="flagsList"></ul>
       </div>
 
-      <p id="recommendationText" class="recommendation"></p>
+      <div id="actionBox" class="action-box"></div>
     </div>
   </div>
   <script src="popup.js"></script>
