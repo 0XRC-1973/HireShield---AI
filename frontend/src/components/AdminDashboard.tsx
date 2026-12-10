@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import { Shield, AlertTriangle, CheckCircle2, Activity, Building2, Users } from 'lucide-react';
 
 const BACKEND_URL = (import.meta.env.VITE_API_URL || 'https://hireshield-api-qolb.onrender.com').replace(/\/$/, '');
@@ -124,3 +124,4 @@ export function AdminDashboard() {
 }
 
 export default AdminDashboard;
+

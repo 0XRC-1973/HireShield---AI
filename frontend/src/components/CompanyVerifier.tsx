@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+﻿import { useState } from 'react';
 import { Building2, ShieldCheck, ShieldAlert, Globe, Mail, Lock, Server, AlertTriangle, CheckCircle2, XCircle } from 'lucide-react';
 
 const BACKEND_URL = (import.meta.env.VITE_API_URL || 'https://hireshield-api-qolb.onrender.com').replace(/\/$/, '');
@@ -429,3 +429,4 @@ export function CompanyVerifier() {
 }
 
 export default CompanyVerifier;
+
